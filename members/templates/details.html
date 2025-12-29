@@ -1,0 +1,15 @@
+{% extends 'master.html' %}
+
+{% block title %}
+    Member Details
+{% endblock %}
+
+{% block content %}
+    <h1>Member Details</h1>
+    <h2>First Name: {{ member.firstname }} Last Name: {{ member.lastname }}</h2>
+    <p>Phone: {{ member.phone }}</p>
+    <p>Member Since: {{ member.member_since }}</p>
+    <p> Back to <a href="/members/">All Members</a></p>
+</body>
+</html>
+{% endblock %}

@@ -1,0 +1,17 @@
+{% extends 'master.html' %}
+
+{% block title %}
+    All Members
+{% endblock %}
+
+
+{% block content %}
+<p><a href="/">Go Main Page</a></p>
+
+    <h1>All Members</h1>
+    <ul>
+        {% for member in members %}
+            <li><a href="details/{{ member.id }}">{{ member.firstname }} {{ member.lastname }}</a></li>
+        {% endfor %}
+    </ul>
+{% endblock %}
